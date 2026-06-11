@@ -1,0 +1,42 @@
+Experience Based Testing Assignment
+1. Advantages of Experience-Based Testing
+Experience-Based Testing (EBT) is a software testing approach where test cases are designed based on the tester's knowledge,
+skills, intuition, and previous experience rather than only relying on documented requirements.
+Advantages:
+Quick Defect Identification
+Experienced testers can identify critical defects faster based on past projects.
+Effective When Requirements Are Incomplete
+Useful when documentation is missing, unclear, or constantly changing.
+Finds Hidden Defects
+Testers can discover issues that may not be covered by formal test cases.
+Improves Test Coverage
+Real-world scenarios and user behaviors can be tested effectively.
+Saves Time
+Less time is required for creating detailed test cases before testing begins.
+Supports Exploratory Testing
+Allows testers to explore the application freely and identify unexpected issues.
+Useful for Risk-Based Testing
+Experienced testers can focus on high-risk areas of the application.
+Enhances Product Quality
+Practical knowledge helps uncover usability, functionality, and performance issue
+
+2. Scenarios to Avoid Experience-Based Testing
+Although Experience-Based Testing is useful, it is not suitable in every situation.
+Scenarios to Avoid:
+Safety-Critical Applications
+Applications such as healthcare, aviation, and nuclear systems require documented and systematic testing.
+Regulatory Compliance Projects
+Projects requiring audits and compliance need complete test documentation and traceability.
+When Test Evidence Is Required
+If proof of testing is needed, relying only on experience-based testing is not sufficient.
+Large Complex Projects
+Projects involving multiple teams require structured test cases and plans.
+Inexperienced Testing Teams
+New testers may miss important defects due to lack of domain knowledge.
+Requirement Validation
+When verifying all requirements, formal testing techniques provide better coverage.
+Automation Testing
+Automated tests require predefined test cases and expected results.
+Knowledge Dependency Risk
+Testing quality may vary depending on the individual tester's experience.
+
